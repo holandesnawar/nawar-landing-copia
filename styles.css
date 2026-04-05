@@ -188,6 +188,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   color: var(--brand-mid);
   background: rgba(2,93,199,.08);
   border: 1px solid rgba(2,93,199,.18);
+  margin-top: -20px;
 }
 .eyebrow-accent {
   color: #e0f2ff;
@@ -734,7 +735,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
    BENTO FEATURES (circle.so style)
 ══════════════════════════════════════════════════════════════ */
 .includes {
-  padding: 100px 0;
+  padding: 70px 0;
   background: var(--off);
   position: relative;
 }
